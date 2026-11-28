@@ -1,0 +1,14 @@
+
+{
+  "name": "Windows 11 QEMU",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "forwardPorts": [5901],
+  "portsAttributes": {
+    "5901": {
+      "label": "Windows 11 VNC",
+      "onAutoForward": "notify",
+      "visibility": "private"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y qemu-system-x86 ovmf swtpm qemu-utils"
+}
